@@ -22,7 +22,7 @@ All playlist data stays on your device. The app does not require an account.
 </p>
 <br>
 
-### User Help (soon)
+### User Help [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/Tiarait/M3U-Tools)
 
 [Information about available settings in the application](https://tiarait.github.io/M3U-Tools-Intro/help.html)
 
